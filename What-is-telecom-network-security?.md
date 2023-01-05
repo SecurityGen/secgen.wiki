@@ -24,7 +24,9 @@ The next issue is protecting data, voice, or video transmitted anywhere someone 
 Encryption addresses this concern by rendering the data unreadable without the key. There are multiple methods for encrypting data while it is being transmitted. These are their names:
  
 ● SSL (Secure Socket Layer)/TLS (Transport Layer Security) (TLS)
+
 ● Secure Shell (SSH)
+
 ● Internet Protocol Security (IPsec)
  
 SSL/TLS
