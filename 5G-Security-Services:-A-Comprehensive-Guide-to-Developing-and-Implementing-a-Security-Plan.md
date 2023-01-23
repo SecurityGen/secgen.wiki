@@ -84,7 +84,7 @@ The policy must also specify the activities taken during an auditable occurrence
 
 Furthermore, a network security policy may branch out into additional rules depending on an organization's infrastructure. A Bluetooth baseline requirements policy, router and switch security policy, and wireless communication policy and standard are examples of additional policies. These policies should include network access rules and behaviors to guarantee that all access points are secure and that all network activity is monitored and reported.
 
-[SecGen](https://secgen.com/5g-security-program.php) is a major worldwide cybersecurity startup focused on defending the telecom industry from threats. With a comprehensive awareness of the unique difficulties that network owners confront, the SecGen team is dedicated to assisting enterprises in safely and resiliently transforming their mobile networks, with a particular focus on 5G. SecGen allows enterprises to offer value without sacrificing security and trust by leveraging their significant expertise in telecom cybersecurity, a broad solution range, and unrivaled global consultancy experience.
+[SecGen](https://secgen.com/) is a major worldwide cybersecurity startup focused on defending the telecom industry from threats. With a comprehensive awareness of the unique difficulties that network owners confront, the SecGen team is dedicated to assisting enterprises in safely and resiliently transforming their mobile networks, with a particular focus on 5G. SecGen allows enterprises to offer value without sacrificing security and trust by leveraging their significant expertise in telecom cybersecurity, a broad solution range, and unrivaled global consultancy experience.
 
 5G security services for your organization
 
