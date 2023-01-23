@@ -72,7 +72,7 @@ According to the privacy policy, the corporation utilizes this information to pr
 
 Teleperformance additionally undertakes to put in place adequate technical and organizational safeguards to protect personal data from unauthorized or illegal processing and accidental loss, deletion, or damage. Furthermore, it agrees to keep personal data correct, complete, and up to date and to keep it only for the time necessary for the purposes for which it is processed.
 
-**What policy ensures that the company provides communications? **   
+What policy ensures that the company provides communications? 
 
 
 A comprehensive network security policy is essential to a company's security strategy. It establishes a precise procedure for conducting periodic information system and network activity reviews to assure data confidentiality, integrity, and availability on the company's systems. The policy must incorporate appropriate hardware, software, or procedural auditing methods to detect and respond to security issues.
