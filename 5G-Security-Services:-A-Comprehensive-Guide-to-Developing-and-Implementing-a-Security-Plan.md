@@ -30,8 +30,7 @@ To Sum Up
 
 A security plan is a detailed document outlining the steps to safeguard an organization's assets, including tangible property, confidential information, and personnel. Organizations must have a security plan to protect their assets and reduce the risk of security breaches. Organizations must consider the increased security risks posed by 5G technology and incorporate [5G security services](https://secgen.com/5g-security-program.php) into their security strategy. These services include guarding against threats particular to 5G, setting up 5G network security, and ensuring 5G rules are followed. 
 
-What are the 8 components of a security 
-plan?    
+**components of a security plan**
 
 A security plan is a detailed document that details the processes and measures that will be done to safeguard an organization's assets, information, and staff. It is critical for enterprises of all sizes since it assists in identifying potential security risks, vulnerabilities, and threats and defines mitigation methods. The eight components of a security plan are as follows:
 
@@ -53,7 +52,7 @@ Monitoring and testing: This component comprises continuous monitoring of the or
 
 Overall, a security plan is an important document that helps organizations identify and reduce security risks, safeguard assets, and comply with applicable laws and regulations. It should be examined and adjusted frequently to guarantee that it will effectively address current and future security concerns.
 
-What must five 5 key points be considered before implementing a security strategy?
+**What must five 5 key points be considered before implementing a security strategy?**
 
 Identify and prioritize assets: Prioritizing the assets that need to be safeguarded before executing a security strategy is crucial. This covers tangible assets like structures and machinery and digital assets like information and intellectual property. Organizations can ensure that their security efforts are concentrated on the areas most important to their operations by identifying and prioritizing assets.
 
@@ -65,7 +64,7 @@ Implement security controls: Organizations should implement security measures to
 
 Continuous monitoring and improvement: Security is a constant process, not a one-time event. Organizations must regularly monitor and review their security strategy and controls to find areas for improvement. Regular testing of security measures and employee training will aid in identifying and addressing any weaknesses in the security strategy. Furthermore, companies should regularly review and update their security policies and procedures to ensure they remain effective in the face of new threats and vulnerabilities.
 
-What Is the Teleperformance Privacy policy?
+**What Is the Teleperformance Privacy policy?**
 
 Teleperformance is a global provider of customer service. The company's privacy policy defines how it gathers, uses, and safeguards the personal information of its clients and workers. The policy applies to data acquired via the company's websites, apps, and other digital channels. Teleperformance may also collect personal information such as names, addresses, email addresses, and phone numbers, as well as sensitive information such as financial and health information, according to the policy.
 
@@ -73,7 +72,7 @@ According to the privacy policy, the corporation utilizes this information to pr
 
 Teleperformance additionally undertakes to put in place adequate technical and organizational safeguards to protect personal data from unauthorized or illegal processing and accidental loss, deletion, or damage. Furthermore, it agrees to keep personal data correct, complete, and up to date and to keep it only for the time necessary for the purposes for which it is processed.
 
-What policy ensures that the company provides communications?    
+**What policy ensures that the company provides communications? **   
 
 
 A comprehensive network security policy is essential to a company's security strategy. It establishes a precise procedure for conducting periodic information system and network activity reviews to assure data confidentiality, integrity, and availability on the company's systems. The policy must incorporate appropriate hardware, software, or procedural auditing methods to detect and respond to security issues.
@@ -86,7 +85,7 @@ Furthermore, a network security policy may branch out into additional rules depe
 
 [SecGen](https://secgen.com/) is a major worldwide cybersecurity startup focused on defending the telecom industry from threats. With a comprehensive awareness of the unique difficulties that network owners confront, the SecGen team is dedicated to assisting enterprises in safely and resiliently transforming their mobile networks, with a particular focus on 5G. SecGen allows enterprises to offer value without sacrificing security and trust by leveraging their significant expertise in telecom cybersecurity, a broad solution range, and unrivaled global consultancy experience.
 
-5G security services for your organization
+**5G security services for your organization**
 
 Organizations must have a security plan to secure their assets and reduce the risk of security breaches. With the advent of 5G technology, enterprises must incorporate 5G security services into their security strategy. Creating and implementing a security plan entails identifying and prioritizing assets, analyzing the threat landscape, creating a complete plan, communicating with and training workers, and constantly assessing and updating the plan.
 
