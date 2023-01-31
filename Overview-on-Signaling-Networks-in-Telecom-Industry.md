@@ -1,4 +1,4 @@
-STable of Contents
+Table of Contents
 
 Signaling Network - An Overview
 What is Signaling in telecommunications?
