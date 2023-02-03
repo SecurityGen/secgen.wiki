@@ -76,7 +76,7 @@ Both traditional firewalls and more advanced Next-Generation Firewalls (NGFWs) c
 
 **Simplified Network Management**: Network management is simplified with next-generation firewalls (NGFWs) due to their streamlined interface and centralized control.
 
-Higher Cost Compared to Standard Firewalls: NGFWs come at a higher price than standard firewalls due to their advanced capabilities and features.
+**Higher Cost Compared to Standard Firewalls**: NGFWs come at a higher price than standard firewalls due to their advanced capabilities and features.
 
 While traditional firewalls and NGFWs protect networks, the latter provides a more all-encompassing solution through their advanced features and functionalities. They improve network visibility, performance, and administrative simplicity; they are optimized for today's high-speed networks.
 
@@ -101,6 +101,7 @@ NGFWs are intended to deliver a unified security solution for enterprise network
 **Protection against advanced threats**: NGFW uses machine learning and artificial intelligence to detect and prevent sophisticated cyber threats.
 
 **SecGen: The Leading Security Solution**
+
 [SecGen](https://secgen.com/) is a well-known security firm that has made a name for itself by safeguarding the telecoms sector. They have a team of specialists that are committed to assisting businesses in the safe and effective upgrade of their mobile networks and who are conversant with the unique security concerns faced by network operators. 
 
 Companies may expand without jeopardizing their security or reputation thanks to SecGen's in-depth understanding of telecom cyber security, various solutions, and unrivalled consulting experience.
