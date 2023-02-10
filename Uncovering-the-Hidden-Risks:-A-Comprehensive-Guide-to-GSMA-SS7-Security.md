@@ -81,11 +81,11 @@ Calls to the target subscriber are prohibited, among other things.
 
 The [GSMA SS7 Security ](https://secgen.com/next-generation-firewall) regularly updates its "SS7 Interconnect Security" guidelines, also known as the FS.11 recommendations. In general, these recommendations define three categories:
 
-Category 1: Messages received only from within the same network are unauthorized at the interconnect level and should not be sent between operators unless an explicit bilateral agreement exists.
+**Category 1**: Messages received only from within the same network are unauthorized at the interconnect level and should not be sent between operators unless an explicit bilateral agreement exists.
 
-Category 2: Messages should be received only from subscribers visiting their home network. These should normally only be received from the home network of an inbound roamer and require intra-packet logic to detect anomalies on inbound or outbound packets.
+**Category 2**: Messages should be received only from subscribers visiting their home network. These should normally only be received from the home network of an inbound roamer and require intra-packet logic to detect anomalies on inbound or outbound packets.
 
-Category 3: Messages should only be received from the network visited by the subscriber. Specifically, MAP packets are permitted to be sent on mobile operator interconnects. To detect anomalies, additional, advanced inter-packet logic must be used. Messages indicating an unusually rapid change of location (as measured by consecutive Location Updates from non-bordering countries within a short period) should be filtered.
+**Category 3**: Messages should only be received from the network visited by the subscriber. Specifically, MAP packets are permitted to be sent on mobile operator interconnects. To detect anomalies, additional, advanced inter-packet logic must be used. Messages indicating an unusually rapid change of location (as measured by consecutive Location Updates from non-bordering countries within a short period) should be filtered.
 
 **What is the SS7 Firewall?**
 
