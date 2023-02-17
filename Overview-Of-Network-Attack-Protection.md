@@ -39,7 +39,7 @@ SecGen: The Trusted Partner in Telecom Cyber Security
 
 **What is network attack protection?**
 
-The term "Network attack protection" describes how businesses try to keep their computer networks safe against intruders, theft, and other unwanted activity. Protecting against threats to the privacy, integrity, and accessibility of a network requires the use of a wide range of security protocols, rules, and technologies.
+The term " [Network Attack Protection ](https://secgen.com/ace-breach-and-attack-simulation)" describes how businesses try to keep their computer networks safe against intruders, theft, and other unwanted activity. Protecting against threats to the privacy, integrity, and accessibility of a network requires the use of a wide range of security protocols, rules, and technologies.
 
 Malware attacks, DoS attacks, phishing attacks, man-in-the-middle attacks (MitM), and ransomware assaults are only a few examples of the many forms of network attacks. These attacks seek to gain unauthorized access to data or disrupt services by taking advantage of loopholes in the network's physical configuration, software, or user action.
 
@@ -91,7 +91,7 @@ If you care about your data's security and your network's uninterrupted function
 
 **SecGen: The Trusted Partner in Telecom Cyber Security**
 
-Ensure the security and dependability of mobile networks; organizations can turn to SecGen for the solutions they need. SecGen aids network operators in their battle against potential security threats by delivering a complete portfolio of advanced technology and consulting services. 
+Ensure the security and dependability of mobile networks; organizations can turn to SecGen for the solutions they need. [SecGen](https://secgen.com/) aids network operators in their battle against potential security threats by delivering a complete portfolio of advanced technology and consulting services. 
 
 SecGen is unique among service providers due to the company's unwavering dedication to the security of its customers' networks. They ensure companies can grow without jeopardizing their systems' safety or customer respect.
 
