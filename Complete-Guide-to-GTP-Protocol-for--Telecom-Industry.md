@@ -34,7 +34,7 @@ The adoption of TCP or UDP as the transport layer protocol in GTP is a central t
 
 Control plane signalling using GTP, such as session setup and teardown, often employs TCP as the underlying transport layer protocol. Signalling messages are often brief and rarely sent, making TCP an ideal transport mechanism.
 
-However, [GTP Protocol](https://secgen.com/telecom-network-security.php)commonly employs UDP as the transport layer protocol for data plane traffic, such as user data transit between the base station and the core network. UDP's streamlined, connectionless approach to transferring data makes it ideal for high-throughput, low-delay applications.
+However, [GTP Protocol](https://secgen.com/telecom-network-security.php) commonly employs UDP as the transport layer protocol for data plane traffic, such as user data transit between the base station and the core network. UDP's streamlined, connectionless approach to transferring data makes it ideal for high-throughput, low-delay applications.
 
 There are several advantages to using UDP for mobile networks' data plane traffic. UDP offers reduced latency and less overhead since it is a more lightweight protocol than TCP. Multimedia streaming and other data-intensive applications typically use UDP because it more efficiently manages big amounts of data.
 
