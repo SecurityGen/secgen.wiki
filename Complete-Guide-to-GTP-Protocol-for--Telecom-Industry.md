@@ -76,7 +76,7 @@ Given the pervasiveness of cyberattacks in today's modern economy, protecting se
 
 Network administrators are having difficulty adapting to the ever-changing threat landscape as the number of cyberattacks continues to rise. SecGen is a cybersecurity firm that aims to protect the telecom industry from cyberattacks and guide businesses through the process of migrating to mobile networks that are both secure and reliable.
 
-[SecGen](https://secgen.com/)is aware of the challenges faced by network administrators when attempting to ensure network security, especially in the context of 5G. The company is dedicated to helping businesses upgrade to the next generation of mobile networks in a way that keeps their networks secure and reliable. 
+[SecGen](https://secgen.com/) is aware of the challenges faced by network administrators when attempting to ensure network security, especially in the context of 5G. The company is dedicated to helping businesses upgrade to the next generation of mobile networks in a way that keeps their networks secure and reliable. 
 
 SecGen is a frontrunner in the fight against cybercrime because of its extensive knowledge of telecom cybersecurity, breadth of available solutions, and great worldwide consulting experience.
 
