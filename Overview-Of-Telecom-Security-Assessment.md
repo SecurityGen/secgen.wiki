@@ -51,7 +51,7 @@ SecGen: Safeguarding Telecommunications Industry
 
 **What is included in a telecom security assessment?**
 
-Telecom network assessment is an important step in discovering and fixing any flaws or dangers in the system. Network infrastructure, security rules, access restrictions, data protection, and incident response are all factors that need to be assessed. Some of the most important aspects of a telecom security evaluation are as follows:
+[Telecom Security Assessment ](https://secgen.com/index.php) is an important step in discovering and fixing any flaws or dangers in the system. Network infrastructure, security rules, access restrictions, data protection, and incident response are all factors that need to be assessed. Some of the most important aspects of a telecom security evaluation are as follows:
 
 **Network infrastructure:** To assess the network's infrastructure, one must examine the network's hardware, software, and connectivity protocols in detail. Potential vulnerabilities in the network's security, such as old or unsupported software or hardware, incorrectly set firewalls, or unsecured protocols, will be uncovered during the evaluation.
 
