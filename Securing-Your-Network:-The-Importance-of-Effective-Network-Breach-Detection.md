@@ -4,8 +4,6 @@ In today's digital world, network breaches have become a major concern for organ
 
 [Network Breach Detection ](https://secgen.com/ace-breach-and-attack-simulation) refers to identifying and responding to security incidents in an organization's IT infrastructure. The goal of breach detection is to identify unauthorized access, data theft, or other security threats as quickly as possible so that appropriate action can be taken to prevent or minimize the impact of a breach.
 
-**What are the three types of intrusion detection systems?**
-
 The three types of intrusion detection systems (IDS) are:
 
 **Network-based IDS (NIDS):** This type of IDS monitors network traffic for signs of suspicious activity, such as abnormal traffic patterns, unauthorized access attempts, and malware signatures.
