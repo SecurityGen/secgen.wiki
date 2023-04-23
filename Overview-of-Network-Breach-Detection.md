@@ -89,7 +89,7 @@ If a hacker breaches a network's defenses, they may abscond with private data, p
 
 Firewalls, software updates, and employee education on cybersecurity best practices are just a few of the many effective measures that may be taken to protect a network from intrusion.
 
-[Network Breach detection](https://secgen.com/ace-breach-and-attack-simulation)
+**SecGen: Pioneering Next-Generation Cybersecurity Solutions for 5G Networks**
 
 As technology keeps getting better, so do the threats it brings. With the arrival of next-generation 5G networks, network operators in the rapidly growing telecoms business are facing new cybersecurity challenges. In answer to these risks, SecGen has put itself at the forefront of creating new ways to protect and improve mobile networks.
 
