@@ -1,7 +1,8 @@
 SMPP (Short Message Peer-to-Peer) is an extensively utilized protocol in the telecommunications industry for exchanging SMS messages between applications and SMS service centers. SMPP's security is a crucial component. 
 
 This article will examine the topic of SMPP security and answer queries regarding its usage, encryption, and current relevance. In addition, we will contrast SMPP with other protocols, such as REST and SS7, highlighting their distinctions and emphasizing the significance of SMPP security measure
-Table of Content
+
+**Table of Content**
 
 Is the SMPP protocol secure?    
 Transport Layer Security (TLS)
