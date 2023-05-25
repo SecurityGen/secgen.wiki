@@ -4,24 +4,42 @@ This article will examine the topic of SMPP security and answer queries regardin
 
 **Table of Content**
 
-Is the SMPP protocol secure?    
+Is the SMPP protocol secure?  
+  
 Transport Layer Security (TLS)
+
 Authentication and Access Control
+
 Message Integrity
+
 What is SMPP used for?
+
 Bulk Messaging
+
 Content Delivery
+
 Two-Way Communication
+
 What is SMPP vs. rest?
+
 Protocol and Communication Style
+
 Purpose and Usage
+
 Data Format and Flexibility
+
 Is SMPP encrypted?
+
 Is SMPP still used?
+
 What is the difference between SS7 and SMPP?
+
 Function and Usage
+
 Scope of Communication
+
 Network Architecture
+
 SecGen: Empowering Business Growth Through Tailored Telecom Cybersecurity Solutions
 
 
