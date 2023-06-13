@@ -4,23 +4,36 @@ It encompasses numerous strategies and technologies to protect sensitive data's 
 **Table of Content**
 
 What is cyber security in telecom?
+
 What are the 5 types of cyber security?
+
 Network Security
+
 Application Security
+
 Endpoint Security
+
 Data Security
+
 Cloud Security
+
 Is cyber security part of telecommunication?
+
 What are the security challenges of telecom?
+
 Network Vulnerabilities
+
 Denial-of-Service (DoS) Attacks
+
 Data Breaches
+
 Mobile Security Risks
+
 Revolutionizing Telecom Security: SecGen's Innovative Approach to Safeguarding Networks
 
 **What is cyber security in telecom?**
 
-[telecom cybersecurity](https://secgen.com/cyber-security-solutions.php) refers to the procedures and safeguards put in place to ensure the safety of the telecom sector online. The risk of unwanted access, data breaches, and malicious actions increases as telecommunication networks become more complicated and linked. 
+[Telecom cybersecurity](https://secgen.com/cyber-security-solutions.php) refers to the procedures and safeguards put in place to ensure the safety of the telecom sector online. The risk of unwanted access, data breaches, and malicious actions increases as telecommunication networks become more complicated and linked. 
 Telecom companies employ cybersecurity tactics and technology to protect their networks, systems, and data from threats. These safeguards include network encryption, intrusion prevention, firewalls, and control mechanisms. 
 Maintaining the confidence of consumers and other stakeholders is crucial to the success of any telecom company; therefore, protecting their data is a top priority. 
 
@@ -31,7 +44,7 @@ The telecommunications sector can protect itself from the ever-evolving cyber th
 Cybersecurity encompasses various domains, and this field has five primary types or areas of focus. Cybersecurity is essential for protecting digital systems, networks, and data from unauthorized access, attacks, and breaches. Let's explore each of these types:
 Network Security: First, network security safeguards computer networks and their infrastructure from attacks. To safeguard private data and mitigate the risk of hacking, a comprehensive set of security measures are implemented, including the utilization of firewalls, intrusion detection systems, and virtual private networks (VPNs).
 
-**Application Security: **Second, applications protect programs from exploits and other threats. Methods like secure coding, frequent updates and patches, and extensive testing are all part of this process. The goal of application security is to safeguard against unwanted intrusion, data loss, and other threats to software.
+**Application Security:** Second, applications protect programs from exploits and other threats. Methods like secure coding, frequent updates and patches, and extensive testing are all part of this process. The goal of application security is to safeguard against unwanted intrusion, data loss, and other threats to software.
 
 **Endpoint Security:** Third, Endpoint Security ensures the safety of specific network-connected devices such as desktops, notebooks, mobile phones, and tablets. 
 
