@@ -2,7 +2,7 @@ Telecom compliance is an essential aspect of the telecommunications industry, gu
 
 Privacy, consumer protection, spectrum management, and network security are a few of the areas that comprise telecom compliance. Governance, Risk, and Compliance (GRC) frameworks are implemented by organizations to effectively manage and monitor telecom compliance, mitigating risks and nurturing a trustworthy industry environment.
 
-**Table of Content: **
+**Table of Content:**
 
 What is compliance in the telecom industry?
 
@@ -61,6 +61,7 @@ GRC, which stands for Governance, Risk, and Compliance, is a framework and appro
 To guarantee that telecommunications firms follow the rules and regulations, effectively manage risks, and operate ethically, GRC provides a systematic and structured strategy.
 
 In the context of telecom, GRC encompasses several key components.
+
 **Governance:** First, GRC aids in identifying the roles and duties of important stakeholders within a business, thus providing a framework for successful governance. It entails establishing rules, procedures, and internal controls that direct decision-making and guarantee adherence to regulations.
 
 **Risk Management:** Second, GRC is useful for risk management in the telecommunications industry by helping to detect, evaluate, and lessen potential threats. Risks must be evaluated, countermeasures implemented, and continuing monitoring performed. 
